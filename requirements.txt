@@ -1,3 +1,4 @@
 git+https://github.com/elena/py2neo
 pandas
 prettytable
+rich
